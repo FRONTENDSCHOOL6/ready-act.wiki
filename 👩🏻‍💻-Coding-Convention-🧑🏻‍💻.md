@@ -19,14 +19,12 @@
 예) name, class, enum, extends, super, const, export, import
 - URL, HTML 같은 범용적인 대문자 약어는 대문자 그대로 사용한다.
 
-# 선언과 할당
+# 선언
 - var는 사용하지 않도록 한다.
 - 값이 변하지 않는 변수: `const`
 - 값이 변하는 변수: `let`
 - const를 let보다 위에 선언한다.
-
-# 배열과 객체
-배열과 객체는 리터럴 방식로 선언한다.
+- 배열과 객체는 리터럴 방식로 선언한다.
 ```js
 // 옳지 않은 예
 let arr = new Array(1, 2, 3, 4, 5);
@@ -35,7 +33,7 @@ let arr = new Array(1, 2, 3, 4, 5);
 let array = [1, 2, 3, 4, 5];
 ```
 
-# 비동기
+# 비동기 통신
 async 함수를 사용한다.
 
 # 함수 반환
