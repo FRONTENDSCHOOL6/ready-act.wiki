@@ -24,6 +24,7 @@ init | 초기 생성 | Init: Create new project
 rename | 파일 혹은 폴더명 수정 또는 이동 작업 | Rename: Rename utils.py to helpers.py
 remove | 파일 삭제 | Remove: Delete obsolete file
 sync | 팀원들과 동기화 | Sync: Pull and Merge
+deploy | 배포 | Deploy: Build
 
 # Tip
 ## 작업 중간에 develop 브랜치 업데이트 시 동기화 방법
